@@ -84,6 +84,13 @@ body:not(.light){
   padding:10px;
   min-height:100vh;
 }
+/* 初期画面はヘッダーを含めて画面の高さに合わせる */
+body:not(:has(#curCarbSel option[value="unknown"]:checked, .twmDay)){
+  min-height:100dvh;
+}
+.wrap:not(:has(#curCarbSel option[value="unknown"]:checked, .twmDay)){
+  min-height:0;
+}
   .card{background:var(--card);border-radius:14px;padding:14px;margin:10px 0;box-shadow:0 8px 24px rgba(0,0,0,.18);border:1px solid var(--border)}
   label{display:block;font-size:13px;color:var(--muted);margin:8px 0 6px}
   input,select,button{width:100%;padding:12px 10px;border-radius:10px;border:1px solid var(--border);background:var(--input);color:var(--text)}
